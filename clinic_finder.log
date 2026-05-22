@@ -1,0 +1,42 @@
+2026-05-22 17:52:42,839 [INFO] Starting clinic website finder. Output: clinic_results.csv
+2026-05-22 17:52:42,839 [INFO] 5 clinics to search (0 already done).
+2026-05-22 17:52:42,839 [INFO] --- Looking up: Mayo Clinic
+2026-05-22 17:52:42,839 [INFO] Searching: "Mayo Clinic" official website
+2026-05-22 17:52:42,890 [WARNING] DuckDuckGo request failed: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Mayo+Clinic%22+official+website
+2026-05-22 17:52:44,891 [INFO] Searching: Mayo Clinic clinic site
+2026-05-22 17:52:44,928 [WARNING] DuckDuckGo request failed: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=Mayo+Clinic+clinic+site
+2026-05-22 17:52:46,929 [INFO] Searching: Mayo Clinic medical center
+2026-05-22 17:52:46,964 [WARNING] DuckDuckGo request failed: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=Mayo+Clinic+medical+center
+2026-05-22 17:52:48,966 [INFO]   No website found.
+2026-05-22 17:52:51,967 [INFO] --- Looking up: Cleveland Clinic
+2026-05-22 17:52:51,967 [INFO] Searching: "Cleveland Clinic" official website
+2026-05-22 17:52:52,002 [WARNING] DuckDuckGo request failed: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Cleveland+Clinic%22+official+website
+2026-05-22 17:52:54,004 [INFO] Searching: Cleveland Clinic clinic site
+2026-05-22 17:52:54,040 [WARNING] DuckDuckGo request failed: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=Cleveland+Clinic+clinic+site
+2026-05-22 17:52:56,041 [INFO] Searching: Cleveland Clinic medical center
+2026-05-22 17:52:56,079 [WARNING] DuckDuckGo request failed: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=Cleveland+Clinic+medical+center
+2026-05-22 17:52:58,081 [INFO]   No website found.
+2026-05-22 17:53:01,082 [INFO] --- Looking up: Johns Hopkins Hospital
+2026-05-22 17:53:01,082 [INFO] Searching: "Johns Hopkins Hospital" official website
+2026-05-22 17:53:01,137 [WARNING] DuckDuckGo request failed: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Johns+Hopkins+Hospital%22+official+website
+2026-05-22 17:53:03,138 [INFO] Searching: Johns Hopkins Hospital clinic site
+2026-05-22 17:53:03,177 [WARNING] DuckDuckGo request failed: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=Johns+Hopkins+Hospital+clinic+site
+2026-05-22 17:53:05,178 [INFO] Searching: Johns Hopkins Hospital medical center
+2026-05-22 17:53:05,215 [WARNING] DuckDuckGo request failed: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=Johns+Hopkins+Hospital+medical+center
+2026-05-22 17:53:07,217 [INFO]   No website found.
+2026-05-22 17:53:10,217 [INFO] --- Looking up: Mount Sinai Hospital
+2026-05-22 17:53:10,217 [INFO] Searching: "Mount Sinai Hospital" official website
+2026-05-22 17:53:10,253 [WARNING] DuckDuckGo request failed: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Mount+Sinai+Hospital%22+official+website
+2026-05-22 17:53:12,254 [INFO] Searching: Mount Sinai Hospital clinic site
+2026-05-22 17:53:12,308 [WARNING] DuckDuckGo request failed: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=Mount+Sinai+Hospital+clinic+site
+2026-05-22 17:53:14,309 [INFO] Searching: Mount Sinai Hospital medical center
+2026-05-22 17:53:14,344 [WARNING] DuckDuckGo request failed: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=Mount+Sinai+Hospital+medical+center
+2026-05-22 17:53:16,346 [INFO]   No website found.
+2026-05-22 17:53:19,346 [INFO] --- Looking up: Massachusetts General Hospital
+2026-05-22 17:53:19,346 [INFO] Searching: "Massachusetts General Hospital" official website
+2026-05-22 17:53:19,382 [WARNING] DuckDuckGo request failed: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=%22Massachusetts+General+Hospital%22+official+website
+2026-05-22 17:53:21,383 [INFO] Searching: Massachusetts General Hospital clinic site
+2026-05-22 17:53:21,428 [WARNING] DuckDuckGo request failed: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=Massachusetts+General+Hospital+clinic+site
+2026-05-22 17:53:23,429 [INFO] Searching: Massachusetts General Hospital medical center
+2026-05-22 17:53:23,462 [WARNING] DuckDuckGo request failed: 403 Client Error: Forbidden for url: https://html.duckduckgo.com/html/?q=Massachusetts+General+Hospital+medical+center
+2026-05-22 17:53:25,464 [INFO]   No website found.
