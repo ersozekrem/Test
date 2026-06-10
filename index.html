@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ekrem Ersöz — Resume</title>
+  <meta name="description" content="Personal resume website of Ekrem Ersöz" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero">
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+    <div class="hero-blob blob-3"></div>
+
+    <div class="container hero-inner">
+      <p class="hero-hello">👋 Hi, my name is</p>
+      <h1 class="hero-name">Ekrem <span class="highlight">Ersöz</span></h1>
+      <p class="hero-title">Your Job Title Here <!-- e.g. Software Engineer --></p>
+      <p class="hero-tagline">
+        A short tagline about yourself — what you do, what you love, and what
+        makes you tick. Edit this in <code>index.html</code>.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:ekremersoz34@gmail.com">Get in touch</a>
+        <a class="btn btn-ghost" href="#experience">See my experience ↓</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section">
+      <h2 class="section-title"><span class="section-num">01</span> About Me</h2>
+      <div class="card card-pop">
+        <p>
+          Write a couple of sentences about yourself here. Where you're from,
+          what you're passionate about, and what you're currently working on.
+          Keep it friendly and human — this is the first thing people read.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section id="experience" class="section">
+      <h2 class="section-title"><span class="section-num">02</span> Experience</h2>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-dot dot-pink"></div>
+          <div class="card">
+            <div class="card-header">
+              <h3>Job Title</h3>
+              <span class="badge badge-pink">2023 — Present</span>
+            </div>
+            <p class="card-subtitle">Company Name · City</p>
+            <ul>
+              <li>Describe a key responsibility or achievement here.</li>
+              <li>Quantify your impact when you can (e.g. "improved X by 40%").</li>
+              <li>Mention the technologies or skills you used.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-dot dot-yellow"></div>
+          <div class="card">
+            <div class="card-header">
+              <h3>Previous Job Title</h3>
+              <span class="badge badge-yellow">2021 — 2023</span>
+            </div>
+            <p class="card-subtitle">Previous Company · City</p>
+            <ul>
+              <li>What you did and why it mattered.</li>
+              <li>Another highlight from this role.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-dot dot-teal"></div>
+          <div class="card">
+            <div class="card-header">
+              <h3>First Job / Internship</h3>
+              <span class="badge badge-teal">2019 — 2021</span>
+            </div>
+            <p class="card-subtitle">Company · City</p>
+            <ul>
+              <li>Where it all started.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section">
+      <h2 class="section-title"><span class="section-num">03</span> Skills</h2>
+      <div class="chips">
+        <span class="chip chip-pink">Skill One</span>
+        <span class="chip chip-yellow">Skill Two</span>
+        <span class="chip chip-teal">Skill Three</span>
+        <span class="chip chip-purple">Skill Four</span>
+        <span class="chip chip-pink">Skill Five</span>
+        <span class="chip chip-teal">Skill Six</span>
+        <span class="chip chip-yellow">Skill Seven</span>
+        <span class="chip chip-purple">Skill Eight</span>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section id="education" class="section">
+      <h2 class="section-title"><span class="section-num">04</span> Education</h2>
+      <div class="grid-2">
+        <div class="card card-pop">
+          <div class="card-header">
+            <h3>Degree Name</h3>
+            <span class="badge badge-purple">2015 — 2019</span>
+          </div>
+          <p class="card-subtitle">University Name</p>
+          <p>Optional: thesis topic, honors, or relevant coursework.</p>
+        </div>
+        <div class="card card-pop">
+          <div class="card-header">
+            <h3>Certification / Course</h3>
+            <span class="badge badge-teal">2020</span>
+          </div>
+          <p class="card-subtitle">Issuing Organization</p>
+          <p>Optional: a certification or course worth showing off.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section">
+      <h2 class="section-title"><span class="section-num">05</span> Contact</h2>
+      <div class="card contact-card">
+        <p class="contact-big">Let's build something together.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:ekremersoz34@gmail.com">ekremersoz34@gmail.com</a>
+          <a class="btn btn-ghost" href="https://github.com/ersozekrem" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost" href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Ekrem Ersöz · Made with plain HTML &amp; CSS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
