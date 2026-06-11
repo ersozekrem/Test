@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Ava Mercer — UI/UX Designer &amp; Art Director</title>
+  <meta name="description" content="Ava Mercer is an independent UI/UX designer and art director in Berlin, crafting digital products, design systems and interactive experiences that move people." />
+  <meta name="theme-color" content="#0b0b0f" />
+  <meta property="og:title" content="Ava Mercer — UI/UX Designer & Art Director" />
+  <meta property="og:description" content="Design beyond screens. Digital products, design systems and interactive experiences crafted in Berlin." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0f'/%3E%3Cpath d='M32 12c2 11 9 18 20 20-11 2-18 9-20 20-2-11-9-18-20-20 11-2 18-9 20-20z' fill='%23c6f24e'/%3E%3C/svg%3E" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preload" href="assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/space-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three.module.min.js" } }
+  </script>
+</head>
+<body>
+
+  <!-- Reusable SVG symbols -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="star" viewBox="0 0 24 24">
+        <path d="M12 0c1.5 7 5 10.5 12 12-7 1.5-10.5 5-12 12-1.5-7-5-10.5-12-12 7-1.5 10.5-5 12-12z"/>
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24" fill="none">
+        <path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Preloader -->
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <p class="preloader-name">AVA&nbsp;MERCER</p>
+      <p class="preloader-count"><span class="preloader-num">0</span></p>
+    </div>
+  </div>
+
+  <!-- Grain -->
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- Custom cursor -->
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span class="cursor-label"></span></div>
+
+  <!-- Header -->
+  <header class="site-head">
+    <a class="head-logo" href="#home" aria-label="Ava Mercer — back to top">
+      Ava&nbsp;Mercer<sup>©</sup>
+    </a>
+    <nav class="head-nav" aria-label="Primary">
+      <a class="head-link" href="#about">About</a>
+      <a class="head-link" href="#work">Work</a>
+      <a class="head-link" href="#services">Services</a>
+      <a class="head-link" href="#recognition">Recognition</a>
+    </nav>
+    <div class="head-right">
+      <a class="head-cta" href="#contact" data-magnetic>Let’s talk
+        <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-overlay" aria-label="Open menu">
+        <span class="menu-btn-line"></span>
+        <span class="menu-btn-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Fullscreen menu -->
+  <div class="menu-overlay" id="menu-overlay">
+    <nav class="menu-nav" aria-label="Menu">
+      <a class="menu-link" href="#home"><span class="menu-link-index">01</span><span class="menu-link-text">Home</span></a>
+      <a class="menu-link" href="#about"><span class="menu-link-index">02</span><span class="menu-link-text">About</span></a>
+      <a class="menu-link" href="#work"><span class="menu-link-index">03</span><span class="menu-link-text">Work</span></a>
+      <a class="menu-link" href="#services"><span class="menu-link-index">04</span><span class="menu-link-text">Services</span></a>
+      <a class="menu-link" href="#contact"><span class="menu-link-index">05</span><span class="menu-link-text">Contact</span></a>
+    </nav>
+    <div class="menu-meta">
+      <a href="mailto:hello@avamercer.studio">hello@avamercer.studio</a>
+      <p>Berlin&nbsp;— <span class="clock">--:--</span></p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <canvas id="gl" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <p class="hero-eyebrow">
+          <svg class="star" aria-hidden="true"><use href="#star"/></svg>
+          Ava Mercer&nbsp;—&nbsp;UI/UX Designer &amp; Art Director
+        </p>
+        <h1 class="hero-title">
+          <span class="hero-line-mask"><span class="hero-line">Design</span></span>
+          <span class="hero-line-mask"><span class="hero-line is-outline">Beyond</span></span>
+          <span class="hero-line-mask"><span class="hero-line">Screens</span></span>
+        </h1>
+      </div>
+      <div class="hero-bottom">
+        <p class="hero-avail"><span class="pulse-dot" aria-hidden="true"></span>Available for projects — Q3 2026</p>
+        <div class="scroll-cue" aria-hidden="true"><span>Scroll</span><i class="scroll-cue-line"></i></div>
+        <p class="hero-loc">Berlin, DE — 52.52°N&nbsp;13.40°E</p>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-row">
+          <span>User Interfaces</span><svg class="star"><use href="#star"/></svg>
+          <span>Design Systems</span><svg class="star"><use href="#star"/></svg>
+          <span>Art Direction</span><svg class="star"><use href="#star"/></svg>
+          <span>Motion Design</span><svg class="star"><use href="#star"/></svg>
+          <span>Prototyping</span><svg class="star"><use href="#star"/></svg>
+          <span>WebGL</span><svg class="star"><use href="#star"/></svg>
+        </div>
+        <div class="marquee-row">
+          <span>User Interfaces</span><svg class="star"><use href="#star"/></svg>
+          <span>Design Systems</span><svg class="star"><use href="#star"/></svg>
+          <span>Art Direction</span><svg class="star"><use href="#star"/></svg>
+          <span>Motion Design</span><svg class="star"><use href="#star"/></svg>
+          <span>Prototyping</span><svg class="star"><use href="#star"/></svg>
+          <span>WebGL</span><svg class="star"><use href="#star"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about section" id="about">
+      <div class="section-head">
+        <p class="section-label"><span class="label-num">01</span>About</p>
+        <h2 class="section-title" data-split-lines>A designer obsessed with&nbsp;feel</h2>
+      </div>
+      <p class="about-statement" data-split-words>
+        I design products that feel inevitable — interfaces with clarity, motion with
+        intent, and details that earn trust. Eight years, sixty launches, one obsession:
+        making complex things feel simple.
+      </p>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p data-fade>Currently independent — partnering with founders, studios and product
+            teams across Europe and the US. Previously lead product designer at a
+            fintech unicorn, where my work reached eleven million people.</p>
+          <p data-fade>My practice sits where systems thinking meets art direction:
+            design systems by day, WebGL experiments by night.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat">
+            <p class="stat-num"><span data-count="8">0</span><em>+</em></p>
+            <p class="stat-label">Years of practice</p>
+          </div>
+          <div class="stat">
+            <p class="stat-num"><span data-count="60">0</span><em>+</em></p>
+            <p class="stat-label">Projects shipped</p>
+          </div>
+          <div class="stat">
+            <p class="stat-num"><span data-count="12">0</span><em></em></p>
+            <p class="stat-label">Design awards</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="work section" id="work">
+      <div class="work-pin">
+        <div class="section-head">
+          <p class="section-label"><span class="label-num">02</span>Selected work</p>
+          <h2 class="section-title" data-split-lines>Recent favourites</h2>
+          <p class="work-hint" aria-hidden="true">Keep scrolling&nbsp;→</p>
+        </div>
+
+        <div class="work-viewport">
+          <div class="work-track">
+
+            <article class="work-card" data-cursor="View">
+              <div class="card-art art-1" aria-hidden="true">
+                <svg viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+                  <circle cx="560" cy="260" r="300" fill="none" stroke="rgba(236,233,226,.16)" stroke-width="1.5"/>
+                  <circle cx="560" cy="260" r="210" fill="none" stroke="rgba(236,233,226,.22)" stroke-width="1.5"/>
+                  <circle cx="560" cy="260" r="120" fill="none" stroke="rgba(198,242,78,.5)" stroke-width="1.5"/>
+                  <rect x="120" y="430" width="330" height="210" rx="22" fill="rgba(236,233,226,.07)" stroke="rgba(236,233,226,.25)"/>
+                  <rect x="160" y="475" width="120" height="14" rx="7" fill="rgba(236,233,226,.5)"/>
+                  <rect x="160" y="505" width="190" height="14" rx="7" fill="rgba(236,233,226,.22)"/>
+                  <rect x="160" y="575" width="80" height="30" rx="15" fill="rgba(198,242,78,.85)"/>
+                  <rect x="200" y="700" width="330" height="210" rx="22" fill="rgba(236,233,226,.05)" stroke="rgba(236,233,226,.18)"/>
+                  <rect x="240" y="745" width="140" height="14" rx="7" fill="rgba(236,233,226,.35)"/>
+                  <rect x="240" y="775" width="210" height="14" rx="7" fill="rgba(236,233,226,.16)"/>
+                  <circle cx="660" cy="640" r="6" fill="rgba(198,242,78,.9)"/>
+                  <path d="M120 260c60-90 170-90 230 0" fill="none" stroke="rgba(124,92,255,.7)" stroke-width="2"/>
+                </svg>
+              </div>
+              <div class="card-info">
+                <p class="card-index">01</p>
+                <h3 class="card-title">Lumen</h3>
+                <p class="card-tags">Fintech · Mobile app · Design system</p>
+                <p class="card-year">2026</p>
+              </div>
+            </article>
+
+            <article class="work-card" data-cursor="View">
+              <div class="card-art art-2" aria-hidden="true">
+                <svg viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+                  <ellipse cx="400" cy="480" rx="330" ry="120" fill="none" stroke="rgba(236,233,226,.2)" stroke-width="1.5" transform="rotate(-18 400 480)"/>
+                  <ellipse cx="400" cy="480" rx="240" ry="84" fill="none" stroke="rgba(198,242,78,.45)" stroke-width="1.5" transform="rotate(-18 400 480)"/>
+                  <circle cx="400" cy="480" r="64" fill="rgba(198,242,78,.12)" stroke="rgba(198,242,78,.7)" stroke-width="1.5"/>
+                  <circle cx="660" cy="385" r="9" fill="rgba(198,242,78,.95)"/>
+                  <circle cx="170" cy="575" r="6" fill="rgba(236,233,226,.7)"/>
+                  <g stroke="rgba(236,233,226,.28)" stroke-width="1.5">
+                    <path d="M140 160v28M126 174h28"/><path d="M660 760v28M646 774h28"/>
+                    <path d="M620 130v20M610 140h20"/><path d="M210 840v20M200 850h20"/>
+                  </g>
+                  <rect x="280" y="730" width="240" height="60" rx="30" fill="rgba(236,233,226,.07)" stroke="rgba(236,233,226,.25)"/>
+                  <circle cx="312" cy="760" r="10" fill="rgba(198,242,78,.85)"/>
+                  <rect x="338" y="753" width="120" height="13" rx="6.5" fill="rgba(236,233,226,.4)"/>
+                </svg>
+              </div>
+              <div class="card-info">
+                <p class="card-index">02</p>
+                <h3 class="card-title">Orbital</h3>
+                <p class="card-tags">SaaS platform · Design system · Web</p>
+                <p class="card-year">2025</p>
+              </div>
+            </article>
+
+            <article class="work-card" data-cursor="View">
+              <div class="card-art art-3" aria-hidden="true">
+                <svg viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+                  <g fill="none" stroke-width="2">
+                    <path d="M0 430q100-110 200 0t200 0 200 0 200 0" stroke="rgba(236,233,226,.5)"/>
+                    <path d="M0 510q100-70 200 0t200 0 200 0 200 0" stroke="rgba(236,233,226,.3)"/>
+                    <path d="M0 590q100-40 200 0t200 0 200 0 200 0" stroke="rgba(236,233,226,.18)"/>
+                    <path d="M0 350q100-150 200 0t200 0 200 0 200 0" stroke="rgba(198,242,78,.55)"/>
+                  </g>
+                  <circle cx="400" cy="430" r="10" fill="rgba(198,242,78,.95)"/>
+                  <g fill="rgba(236,233,226,.55)">
+                    <rect x="330" y="770" width="8" height="46" rx="4"/><rect x="350" y="752" width="8" height="64" rx="4"/>
+                    <rect x="370" y="782" width="8" height="34" rx="4"/><rect x="390" y="740" width="8" height="76" rx="4"/>
+                    <rect x="410" y="764" width="8" height="52" rx="4"/><rect x="430" y="778" width="8" height="38" rx="4"/>
+                    <rect x="450" y="756" width="8" height="60" rx="4"/>
+                  </g>
+                  <circle cx="620" cy="190" r="54" fill="none" stroke="rgba(236,233,226,.25)" stroke-width="1.5"/>
+                  <path d="M608 168v44l36-22z" fill="rgba(236,233,226,.7)"/>
+                </svg>
+              </div>
+              <div class="card-info">
+                <p class="card-index">03</p>
+                <h3 class="card-title">Pulsewave</h3>
+                <p class="card-tags">Music streaming · Concept · WebGL</p>
+                <p class="card-year">2025</p>
+              </div>
+            </article>
+
+            <article class="work-card" data-cursor="View">
+              <div class="card-art art-4" aria-hidden="true">
+                <svg viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+                  <g fill="none" stroke="rgba(236,233,226,.2)" stroke-width="1.5">
+                    <path d="M-50 700q220-180 450-120t450-40"/>
+                    <path d="M-50 640q220-200 450-150t450-60"/>
+                    <path d="M-50 580q220-220 450-180t450-80"/>
+                    <path d="M-50 760q220-160 450-90t450-20"/>
+                  </g>
+                  <path d="M150 320q240 140 480 30" fill="none" stroke="rgba(198,242,78,.7)" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/>
+                  <circle cx="150" cy="320" r="8" fill="rgba(236,233,226,.85)"/>
+                  <circle cx="630" cy="350" r="12" fill="none" stroke="rgba(198,242,78,.9)" stroke-width="2"/>
+                  <circle cx="630" cy="350" r="4" fill="rgba(198,242,78,.9)"/>
+                  <rect x="120" y="800" width="270" height="64" rx="32" fill="rgba(236,233,226,.07)" stroke="rgba(236,233,226,.25)"/>
+                  <rect x="152" y="824" width="150" height="14" rx="7" fill="rgba(236,233,226,.4)"/>
+                </svg>
+              </div>
+              <div class="card-info">
+                <p class="card-index">04</p>
+                <h3 class="card-title">Atlas</h3>
+                <p class="card-tags">Travel · Booking experience · iOS</p>
+                <p class="card-year">2024</p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="work-foot">
+          <div class="work-progress" aria-hidden="true"><span class="work-progress-bar"></span></div>
+          <p class="work-note" data-fade>Full case studies available on request.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="services section" id="services">
+      <div class="section-head">
+        <p class="section-label"><span class="label-num">03</span>What I do</p>
+        <h2 class="section-title" data-split-lines>Capabilities</h2>
+      </div>
+      <ul class="services-list">
+        <li class="service-row">
+          <span class="srv-index">01</span>
+          <h3 class="srv-name">Product &amp; UX design</h3>
+          <p class="srv-desc">Research, flows, wireframes and pixel-final UI for web and mobile products that actually ship.</p>
+          <span class="srv-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow"/></svg></span>
+        </li>
+        <li class="service-row">
+          <span class="srv-index">02</span>
+          <h3 class="srv-name">Design systems</h3>
+          <p class="srv-desc">Scalable component libraries, tokens and documentation that keep teams fast and products consistent.</p>
+          <span class="srv-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow"/></svg></span>
+        </li>
+        <li class="service-row">
+          <span class="srv-index">03</span>
+          <h3 class="srv-name">Interaction &amp; motion</h3>
+          <p class="srv-desc">Micro-interactions, prototypes and motion language that make interfaces feel alive and intentional.</p>
+          <span class="srv-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow"/></svg></span>
+        </li>
+        <li class="service-row">
+          <span class="srv-index">04</span>
+          <h3 class="srv-name">Brand &amp; art direction</h3>
+          <p class="srv-desc">Identities, typography and visual worlds that carry from the landing page deep into the product.</p>
+          <span class="srv-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow"/></svg></span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ RECOGNITION ============ -->
+    <section class="awards section" id="recognition">
+      <div class="section-head">
+        <p class="section-label"><span class="label-num">04</span>Recognition</p>
+        <h2 class="section-title" data-split-lines>Selected honours</h2>
+      </div>
+      <ul class="awards-list">
+        <li class="award-row" data-fade>
+          <p class="award-name">Awwwards</p><p class="award-what">Site of the Day ×3</p><p class="award-year">2024–26</p>
+        </li>
+        <li class="award-row" data-fade>
+          <p class="award-name">FWA</p><p class="award-what">FWA of the Day</p><p class="award-year">2025</p>
+        </li>
+        <li class="award-row" data-fade>
+          <p class="award-name">CSS Design Awards</p><p class="award-what">Best UI · WOTY nominee</p><p class="award-year">2025</p>
+        </li>
+        <li class="award-row" data-fade>
+          <p class="award-name">The Webby Awards</p><p class="award-what">Honoree, Web design</p><p class="award-year">2024</p>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-foot" id="contact">
+    <p class="foot-kicker" data-fade>Have a project in mind?</p>
+    <div class="foot-cta-wrap">
+      <a class="foot-cta" href="mailto:hello@avamercer.studio" data-magnetic>Let’s&nbsp;talk</a>
+      <div class="foot-badge" aria-hidden="true">
+        <svg viewBox="0 0 120 120">
+          <defs><path id="badge-circle" d="M60 12a48 48 0 1 1 0 96 48 48 0 1 1 0-96"/></defs>
+          <text>
+            <textPath href="#badge-circle">Open for freelance • Summer 2026 • Open for freelance •</textPath>
+          </text>
+          <svg class="icon" x="46" y="46" width="28" height="28" viewBox="0 0 24 24"><use href="#arrow"/></svg>
+        </svg>
+      </div>
+    </div>
+    <div class="foot-grid">
+      <div class="foot-col">
+        <p class="foot-label">Email</p>
+        <a href="mailto:hello@avamercer.studio">hello@avamercer.studio</a>
+      </div>
+      <div class="foot-col">
+        <p class="foot-label">Socials</p>
+        <ul class="foot-socials">
+          <li><a href="#" title="Add your Dribbble URL">Dribbble</a></li>
+          <li><a href="#" title="Add your Behance URL">Behance</a></li>
+          <li><a href="#" title="Add your LinkedIn URL">LinkedIn</a></li>
+          <li><a href="#" title="Add your Instagram URL">Instagram</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <p class="foot-label">Local time</p>
+        <p><span class="clock">--:--</span> — Berlin, Germany</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 Ava Mercer. All rights reserved.</p>
+      <p class="foot-credit">Designed &amp; built with GSAP + Three.js</p>
+      <button class="to-top" type="button">Back to top
+        <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+      </button>
+    </div>
+  </footer>
+
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="vendor/SplitText.min.js" defer></script>
+  <script src="vendor/lenis.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script type="module" src="js/scene.js"></script>
+</body>
+</html>
